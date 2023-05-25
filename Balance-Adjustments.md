@@ -12,67 +12,67 @@
 
 - ↑ Damage Increased: 50 → 70
 
-#### Fetid Baghnakhs
+#### [Fetid Baghnakhs](https://terraria.wiki.gg/wiki/Fetid_Baghnakhs)
 
 - ↑ Damage Increased: 60 → 70
 - ↑ Use Time Reduced: 8 → 7
 
-#### Daedalus Stormbow
+#### [Daedalus Stormbow](https://terraria.wiki.gg/wiki/Daedalus_Stormbow)
 
 - ↑ Damage Increased: 38 → 40
 
-#### Cactus Breastplate
+#### [Cactus Breastplate](https://terraria.wiki.gg/wiki/Cactus_armor)
 
 - ↑ Defense Increased: 1 → 3
 
-#### Cactus Sword
+#### [Cactus Sword](https://terraria.wiki.gg/wiki/Cactus_Sword)
 
 - ↑ Use Time Reduced: 30 → 25
 - ↑ Knockback Increased: 4.5 → 5
 
-#### Enchanted Sword
+#### [Enchanted Sword](https://terraria.wiki.gg/wiki/Enchanted_Sword)
 
 - ↑ Damage Increased: 23 → 24
 - ↑ Use Time Reduced: 21 → 18
 - ↑ Knockback Increased: 4.25 → 5.25
 
-#### Falcon Blade
+#### [Falcon Blade](https://terraria.wiki.gg/wiki/Falcon_Blade)
 
 - ↑ Damage Increased: 25 → 30
 - ↑ Use Time Reduced: 20 → 15
 
-#### Beam Sword
+#### [Beam Sword](https://terraria.wiki.gg/wiki/Beam_Sword)
 
 - ↑ Use Time Reduced: 20 → 15
 
-#### The Bee's Knees
+#### [The Bee's Knees](https://terraria.wiki.gg/wiki/The_Bee%27s_Knees)
 
 - ↑ Damage Increased: 23 → 26
 
-#### Clockwork Assault Rifle
+#### [Clockwork Assault Rifle](https://terraria.wiki.gg/wiki/Clockwork_Assault_Rifle)
 
 - ↑ Damage Increased: 17 → 19
 
-#### Marrow
+#### [Marrow](https://terraria.wiki.gg/wiki/Marrow)
 
 - ↑ Damage Increased: 53 → 70
 - ↑ Use Time Reduced: 19 → 17
 - ↑ Critical Strike Chance Increased: 9% → 11%
 
-#### Ice Bow
+#### [Ice Bow](https://terraria.wiki.gg/wiki/Ice_Bow)
 
 - ↑ Damage Increased: 39 → 50
 
-#### Flintlock Pistol
+#### [Flintlock Pistol](https://terraria.wiki.gg/wiki/Flintlock_Pistol)
 
 - ↑ Damage Increased: 13 → 15
 
-#### Flare Gun
+#### [Flare Gun](https://terraria.wiki.gg/wiki/Flare_Gun)
 
 - ↑ Damage Increased: 2 → 8
 - ↑ Critical Strike Chance Increased: 0% → 4%
 
-#### Christmas Tree Sword
+#### [Christmas Tree Sword](https://terraria.wiki.gg/wiki/Christmas_Tree_Sword)
 
 - ↑ Damage Increased: 86 → 95
 
