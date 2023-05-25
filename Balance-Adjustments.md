@@ -103,15 +103,29 @@
 
 - ↑ Damage Increased: 165 → 180
 
-#### []()
+#### [Rainbow Crystal Staff](https://terraria.wiki.gg/wiki/Rainbow_Crystal_Staff)
 
-#### []()
+- ↑ Damage Increased: 130 → 150
 
-#### []()
+#### [Xeno Staff](https://terraria.wiki.gg/wiki/Xeno_Staff)
 
-#### []()
+- ↑ Damage Increased: 36 → 44
 
-#### []()
+#### [Stardust Cell Staff](https://terraria.wiki.gg/wiki/Stardust_Cell_Staff)
+
+- ↑ Damage Increased: 60 → 70
+
+#### [Stardust Helmet](https://terraria.wiki.gg/wiki/Stardust_armor)
+
+- ↑ Defense Increased: 10 → 12
+
+#### [Stardust Plate](https://terraria.wiki.gg/wiki/Stardust_armor)
+
+- ↑ Defense Increased: 16 → 18
+
+#### [Stardust Leggings](https://terraria.wiki.gg/wiki/Stardust_armor)
+
+- ↑ Defense Increased: 12 → 14
 
 #### []()
 <TODO>
