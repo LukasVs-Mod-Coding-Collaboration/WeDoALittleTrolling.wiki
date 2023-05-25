@@ -142,6 +142,15 @@
 #### [Tiki Mask](https://terraria.wiki.gg/wiki/Tiki_armor)
 
 - ↑ Defense Increased: 6 → 7
+- ↑ Buy Price Reduced: 50 Gold → 30 Gold
+
+#### [Tiki Shirt](https://terraria.wiki.gg/wiki/Tiki_armor)
+
+- ↑ Buy Price Reduced: 50 Gold → 30 Gold
+
+#### [Tiki Pants](https://terraria.wiki.gg/wiki/Tiki_armor)
+
+- ↑ Buy Price Reduced: 50 Gold → 30 Gold
 
 #### [Spooky Helmet](https://terraria.wiki.gg/wiki/Spooky_armor)
 
