@@ -59,9 +59,9 @@
 
 #### [Marrow](https://terraria.wiki.gg/wiki/Marrow)
 
-- ↑ Damage Increased: 53 → 70
-- ↑ Use Time Reduced: 19 → 17
-- ↑ Critical Strike Chance Increased: 9% → 11%
+- ↑ Damage Increased: 53 → 80
+- ↑ Use Time Reduced: 19 → 16
+- ↑ Critical Strike Chance Increased: 9% → 12%
 
 #### [Ice Bow](https://terraria.wiki.gg/wiki/Ice_Bow)
 
