@@ -1,6 +1,6 @@
-Welcome to the WeDoALittleTrolling wiki!
+**Welcome to the WeDoALittleTrolling wiki!**
 
-Useful Pages:
+**Useful Pages:**
 
 - [Balance Adjustments](https://github.com/LukasVs-Mod-Coding-Collaboration/WeDoALittleTrolling/wiki/Balance-Adjustments)
 
