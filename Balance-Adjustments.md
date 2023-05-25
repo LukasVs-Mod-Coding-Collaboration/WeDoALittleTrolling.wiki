@@ -183,6 +183,30 @@
 
 - ↑ Defense Increased: 4 → 5
 
+#### [Obsidian Outlaw Hat](https://terraria.wiki.gg/wiki/Obsidian_armor)
+
+- ↑ Defense Increased: 4 → 5
+
+#### [Obsidian Longcoat](https://terraria.wiki.gg/wiki/Obsidian_armor)
+
+- ↑ Defense Increased: 6 → 7
+
+#### [Obsidian Pants](https://terraria.wiki.gg/wiki/Obsidian_armor)
+
+- ↑ Defense Increased: 5 → 6
+
+#### [Spider Mask](https://terraria.wiki.gg/wiki/Spider_armor)
+
+- ↑ Defense Increased: 5 → 7
+
+#### [Spider Breastplate](https://terraria.wiki.gg/wiki/Spider_armor)
+
+- ↑ Defense Increased: 8 → 10
+
+#### [Spider Greaves](https://terraria.wiki.gg/wiki/Spider_armor)
+
+- ↑ Defense Increased: 7 → 9
+
 #### []()
 
 
@@ -193,5 +217,8 @@
 
 #### []()
 
+
+
+#### []()
 #### []()
 <TODO>
