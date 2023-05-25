@@ -1,6 +1,6 @@
 ## WeDoALittleTrolling currently makes the following Balance Adjustments to the game:
 
-### Legend:
+### Legend
 
 **↑ Buff**
 
