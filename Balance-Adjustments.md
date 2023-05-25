@@ -76,4 +76,42 @@
 
 - ↑ Damage Increased: 86 → 95
 
+#### [Last Prism](https://terraria.wiki.gg/wiki/Last_Prism)
+
+- ↑ Mana Usage Reduced: 12 → 8
+
+#### [Clinger Staff](https://terraria.wiki.gg/wiki/Clinger_Staff)
+
+- ↑ Damage Increased: 43 → 50
+
+
+#### [Razorblade Typhoon](https://terraria.wiki.gg/wiki/Razorblade_Typhoon)
+
+- ↓ Damage Reduced: 85 → 60
+- ↑ Projectiles Per Shot Increased: 1 → 2
+
+#### [Optic Staff](https://terraria.wiki.gg/wiki/Optic_Staff)
+
+- ↑ Damage Increased: 24 → 32
+
+#### [Dark Harvest](https://terraria.wiki.gg/wiki/Dark_Harvest)
+
+- ↑ Damage Increased: 100 → 125
+- ↑ Use Time Reduced: 27 → 25
+
+#### [Morning Star](https://terraria.wiki.gg/wiki/Morning_Star)
+
+- ↑ Damage Increased: 165 → 180
+
+#### []()
+
+#### []()
+
+#### []()
+
+#### []()
+
+#### []()
+
+#### []()
 <TODO>
