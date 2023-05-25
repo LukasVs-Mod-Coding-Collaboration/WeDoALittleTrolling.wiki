@@ -59,6 +59,21 @@
 - ↑ Use Time Reduced: 19 → 17
 - ↑ Critical Strike Chance Increased: 9% → 11%
 
-### Ice Bow
+#### Ice Bow
 
 - ↑ Damage Increased: 39 → 50
+
+#### Flintlock Pistol
+
+- ↑ Damage Increased: 13 → 15
+
+#### Flare Gun
+
+- ↑ Damage Increased: 2 → 8
+- ↑ Critical Strike Chance Increased: 0% → 4%
+
+#### Christmas Tree Sword
+
+- ↑ Damage Increased: 86 → 95
+
+<TODO>
