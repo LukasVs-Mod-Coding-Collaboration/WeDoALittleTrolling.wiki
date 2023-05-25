@@ -20,3 +20,45 @@
 #### Daedalus Stormbow
 
 - ↑ Damage Increased: 38 → 40
+
+#### Cactus Breastplate
+
+- ↑ Defense Increased: 1 → 3
+
+#### Cactus Sword
+
+- ↑ Use Time Reduced: 30 → 25
+- ↑ Knockback Increased: 4.5 → 5
+
+#### Enchanted Sword
+
+- ↑ Damage Increased: 23 → 24
+- ↑ Use Time Reduced: 21 → 18
+- ↑ Knockback Increased: 4.25 → 5.25
+
+#### Falcon Blade
+
+- ↑ Damage Increased: 25 → 30
+- ↑ Use Time Reduced: 20 → 15
+
+#### Beam Sword
+
+- ↑ Use Time Reduced: 20 → 15
+
+#### The Bee's Knees
+
+- ↑ Damage Increased: 23 → 26
+
+#### Clockwork Assault Rifle
+
+- ↑ Damage Increased: 17 → 19
+
+#### Marrow
+
+- ↑ Damage Increased: 53 → 70
+- ↑ Use Time Reduced: 19 → 17
+- ↑ Critical Strike Chance Increased: 9% → 11%
+
+### Ice Bow
+
+- ↑ Damage Increased: 39 → 50
