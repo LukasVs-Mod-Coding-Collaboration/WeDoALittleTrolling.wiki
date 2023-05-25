@@ -74,7 +74,7 @@
 
 #### [Christmas Tree Sword](https://terraria.wiki.gg/wiki/Christmas_Tree_Sword)
 
-- ↓ Damage Reduced: 86 → 95
+- ↑ Damage Increased: 86 → 95
 
 #### [Orange Zapinator](https://terraria.wiki.gg/wiki/Orange_Zapinator)
 
