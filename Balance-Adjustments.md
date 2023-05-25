@@ -216,18 +216,26 @@
 
 - ↑ Defense Increased: 7 → 9
 
-#### []()
+#### [Forbidden Mask](https://terraria.wiki.gg/wiki/Forbidden_armor)
 
+- ↑ Defense Increased: 6 → 8
 
+#### [Forbidden Robes](https://terraria.wiki.gg/wiki/Forbidden_armor)
 
-#### []()
+- ↑ Defense Increased: 12 → 14
 
+#### [Forbidden Treads](https://terraria.wiki.gg/wiki/Forbidden_armor)
 
+- ↑ Defense Increased: 8 → 10
 
-#### []()
+#### [Electrosphere Launcher](https://terraria.wiki.gg/wiki/Electrosphere_Launcher)
 
+- ⇅ Enabled Autofire By Default
 
+#### [Sniper Rifle](https://terraria.wiki.gg/wiki/Sniper_Rifle)
 
-#### []()
-#### []()
-<TODO>
+- ⇅ Enabled Autofire By Default
+
+#### [Star Wrath](https://terraria.wiki.gg/wiki/Star_Wrath)
+
+- ↑ Damage Increased: 170 → 220
