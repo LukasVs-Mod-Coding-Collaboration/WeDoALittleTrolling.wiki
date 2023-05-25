@@ -127,5 +127,17 @@
 
 - ↑ Defense Increased: 12 → 14
 
+#### [Nebula Helmet](https://terraria.wiki.gg/wiki/Nebula_armor)
+
+- ↑ Defense Increased: 14 → 16
+
+#### [Nebula Breastplate](https://terraria.wiki.gg/wiki/Nebula_armor)
+
+- ↑ Defense Increased: 18 → 20
+
+#### [Nebula Leggings](https://terraria.wiki.gg/wiki/Nebula_armor)
+
+- ↑ Defense Increased: 14 → 16
+
 #### []()
 <TODO>
