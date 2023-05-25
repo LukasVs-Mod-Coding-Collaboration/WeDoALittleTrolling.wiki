@@ -17,9 +17,13 @@
 - ↑ Damage Increased: 60 → 70
 - ↑ Use Time Reduced: 8 → 7
 
-#### [Daedalus Stormbow](https://terraria.wiki.gg/wiki/Daedalus_Stormbow)
+#### [Chlorophyte Shotbow](https://terraria.wiki.gg/wiki/Chlorophyte_Shotbow)
 
-- ↑ Damage Increased: 38 → 40
+- ↑ Damage Increased: 34 → 40
+
+#### [Phantom Phoenix](https://terraria.wiki.gg/wiki/Phantom_Phoenix)
+
+- ↑ Damage Increased: 32 → 40
 
 #### [Cactus Breastplate](https://terraria.wiki.gg/wiki/Cactus_armor)
 
