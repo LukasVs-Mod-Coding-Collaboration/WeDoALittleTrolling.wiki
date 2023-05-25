@@ -74,7 +74,17 @@
 
 #### [Christmas Tree Sword](https://terraria.wiki.gg/wiki/Christmas_Tree_Sword)
 
-- ↑ Damage Increased: 86 → 95
+- ↓ Damage Reduced: 86 → 95
+
+#### [Orange Zapinator](https://terraria.wiki.gg/wiki/Orange_Zapinator)
+
+- ↓ Damage Reduced: 100 → 80
+- ↓ Use Time Increased: 36 → 37
+
+#### [Gray Zapinator](https://terraria.wiki.gg/wiki/Gray_Zapinator)
+
+- ↓ Damage Reduced: 42 → 36
+- ↓ Use Time Increased: 36 → 37
 
 #### [Last Prism](https://terraria.wiki.gg/wiki/Last_Prism)
 
