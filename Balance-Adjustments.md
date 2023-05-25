@@ -139,5 +139,59 @@
 
 - ↑ Defense Increased: 14 → 16
 
+#### [Tiki Mask](https://terraria.wiki.gg/wiki/Tiki_armor)
+
+- ↑ Defense Increased: 6 → 7
+
+#### [Spooky Helmet](https://terraria.wiki.gg/wiki/Spooky_armor)
+
+- ↑ Defense Increased: 9 → 11
+
+#### [Spooky Breastplate](https://terraria.wiki.gg/wiki/Spooky_armor)
+
+- ↑ Defense Increased: 11 → 15
+
+#### [Spooky Leggings](https://terraria.wiki.gg/wiki/Spooky_armor)
+
+- ↑ Defense Increased: 10 → 12
+
+#### [Spectre Robe](https://terraria.wiki.gg/wiki/Spectre_armor)
+
+- ↑ Defense Increased: 14 → 16
+
+#### [Bee Headgear](https://terraria.wiki.gg/wiki/Bee_armor)
+
+- ↑ Defense Increased: 4 → 5
+
+#### [Bee Breastplate](https://terraria.wiki.gg/wiki/Bee_armor)
+
+- ↑ Defense Increased: 5 → 6
+
+#### [Bee Greaves](https://terraria.wiki.gg/wiki/Bee_armor)
+
+- ↑ Defense Increased: 4 → 5
+
+#### [Fossil Helmet](https://terraria.wiki.gg/wiki/Fossil_armor)
+
+- ↑ Defense Increased: 4 → 5
+
+#### [Fossil Plate](https://terraria.wiki.gg/wiki/Fossil_armor)
+
+- ↑ Defense Increased: 5 → 6
+
+#### [Fossil Greaves](https://terraria.wiki.gg/wiki/Fossil_armor)
+
+- ↑ Defense Increased: 4 → 5
+
+#### []()
+
+
+
+#### []()
+
+
+
+#### []()
+
 #### []()
 <TODO>
