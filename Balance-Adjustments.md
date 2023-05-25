@@ -8,7 +8,7 @@
 
 **⇅ Change**
 
-#### Phantasm
+#### [Phantasm](https://terraria.wiki.gg/wiki/Phantasm)
 
 - ↑ Damage Increased: 50 → 70
 
