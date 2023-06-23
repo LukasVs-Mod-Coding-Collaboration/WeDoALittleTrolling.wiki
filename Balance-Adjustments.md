@@ -1,5 +1,7 @@
 ## WeDoALittleTrolling currently makes the following Balance Adjustments to the game:
 
+### (!) This page is outdated and only applies to legacy versions 0.7.x (!)
+
 ### Legend
 
 **↑ Buff**
