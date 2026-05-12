@@ -1,0 +1,3 @@
+## Disclaimer
+
+This mod is the product of several years of small additions, changes and adjustments that we never properly documented. We ourselves have no actual comprehensive knowledge of every little thing the mod does anymore as a result of this, and thus I cannot guarantee that everything will be listed here. Should this overview be faulty or incomplete when you happen upon it, I apologize profusely, but please understand that the issue is too deeply rooted for me to fix on a whim, as it would require digging through every single class of the project- and damn, there are a lot of them by now. -Cinfu
