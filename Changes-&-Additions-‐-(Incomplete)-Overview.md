@@ -8,7 +8,7 @@ This mod is the product of several years of small additions, changes and adjustm
 \-The stat balance of numerous items  
 \-The set bonuses of certain armors   
 \-The behavior of some weapons  
-\-The AI of specific bosses and NPCs 
+\-The AI of specific bosses and NPCs  
 \-The attributes of specific bosses and NPCs  
 \-The loot tables of Fishing Crates  
 \-The prices of certain items in NPC shops  
